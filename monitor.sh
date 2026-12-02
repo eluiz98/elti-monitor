@@ -4,7 +4,7 @@
 # Para cada host: HTTPS responde com status < 500 e certificado vale por mais de DIAS_CERT dias.
 # Tudo ok -> ping no Healthchecks; algum problema -> /fail com a lista. Sem ping -> o Healthchecks avisa.
 set -u
-DIAS_CERT=${DIAS_CERT:-14}
+DIAS_CERT=${DIAS_CERT:-21}   # o NPM renova com 30 dias; abaixo de 21 a renovação falhou
 problemas=()
 agora=$(date +%s)
 while read -r h; do

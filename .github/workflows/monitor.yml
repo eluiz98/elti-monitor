@@ -1,7 +1,7 @@
 name: Certificados
 
 # Desde 07/11/2026 o "está no ar" de 15 em 15 min roda no Cloudflare Worker (worker/), porque o
-# agendamento do GitHub atrasava ~6 h. Aqui fica a validade dos certificados (>= 14 dias) e o HTTPS
+# agendamento do GitHub atrasava ~6 h. Aqui fica a validade dos certificados (>= 21 dias) e o HTTPS
 # de cada host, a cada 6 h. Se falhar, o próprio GitHub manda e-mail de "workflow failed".
 on:
   schedule:
